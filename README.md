@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+HYUNWOO+LEE+%F0%9F%91%8B;Embedded+Systems+Developer;C+%2F+C%2B%2B+%2F+Qt+%2F+Python" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+HYUNWOO+LEE+%F0%9F%91%8B" alt="Typing SVG" /></a>
 
 <br/>
 
@@ -14,29 +14,6 @@
 
 ## 🧑‍💻 About Me
 
-```c
-#include <stdio.h>
-
-typedef struct {
-    const char *name;
-    const char *role;
-    const char *focus[3];
-    const char *learning;
-} Developer;
-
-int main(void) {
-    Developer me = {
-        .name     = "HYUNWOO LEE",
-        .role     = "Embedded Systems Developer",
-        .focus    = { "Firmware", "Qt GUI", "HW/SW Integration" },
-        .learning = "Always."
-    };
-    printf("Hello, World! I'm %s.\n", me.name);
-    return 0;
-}
-```
-
-- 🔧 **임베디드 펌웨어**와 **Qt 기반 GUI**를 함께 다룹니다
 - 🛠️ 좋아하는 조합: **C / C++ / Qt / Python**
 - 🚀 작은 보드부터 사용자 인터페이스까지, 한 줄로 잇는 일을 즐깁니다
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/hyunwoo-lee-b71773393/)
